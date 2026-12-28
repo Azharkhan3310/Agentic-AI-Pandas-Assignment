@@ -1,0 +1,43 @@
+product_id,product_name,category,brand,cost_price,sale_price,stock
+P001,Wireless Earbuds,Electronics,SoundPro,2600,3999,120
+P002,Smart Watch,Electronics,TimeTek,5200,7999,80
+P003,Power Bank 20000mAh,Electronics,ChargeUp,2900,4499,150
+P004,Bluetooth Speaker,Electronics,SoundPro,3800,5999,60
+P005,Android Smartphone,Electronics,Nexa,38000,46999,35
+P006,Laptop 15-inch,Electronics,Nexa,98000,119999,15
+P007,USB-C Charger,Electronic,ChargeUp,900,1499,200
+P008,Gaming Mouse,Electronics,ClickMax,1700,2799,90
+P009,Men's Kurta,Fashion,Rang Bazaar,1900,3299,140
+P010,Lawn 3-Piece Suit,Fashion,Rang Bazaar,3100,4999,160
+P011,Running Shoes,Fashion,StrideOn,4200,6499,70
+P012,Leather Wallet,Fashion,Urban Hide,900,1599,110
+P013,Hoodie,Fashion,StrideOn,1800,2999,95
+P014,Sunglasses,Fashion,Urban Hide,1100,1999,85
+P015,Embroidered Shawl,Fashion,Rang Bazaar,2700,4299,60
+P016,Non-stick Frying Pan,Home & Kitchen,ChefMate,1900,2999,75
+P017,Electric Kettle,Home & Kitchen,ChefMate,2300,3499,90
+P018,Air Fryer,Home & Kitchen,ChefMate,11500,15999,30
+P019,Bedsheet Set,Home & Kitchen,SoftNest,2400,3799,100
+P020,Table Lamp,home & kitchen,SoftNest,1300,2199,55
+P021,Dinner Set 24-Piece,Home & Kitchen,ChefMate,4900,7499,40
+P022,Face Wash,Beauty,GlowUp,380,649,300
+P023,Sunscreen SPF 50,Beauty,GlowUp,750,1199,220
+P024,Perfume 100ml,Beauty,Aroma House,2600,3999,90
+P025,Hair Dryer,Beauty,StyleIt,2800,4299,50
+P026,Lipstick,Beauty,GlowUp,520,899,250
+P027,Basmati Rice 5kg,Groceries,Kisan Choice,1550,1899,400
+P028,Cooking Oil 5L,Groceries,Kisan Choice,2550,2999,350
+P029,Green Tea 100 Bags,Groceries,ChaiTime,520,799,300
+P030,Mixed Dry Fruits 1kg,Groceries,Kisan Choice,2900,3799,120
+P031,Dates 1kg,Groceries,Kisan Choice,1100,1499,200
+P032,Cricket Bat,Sports,BoundaryX,4300,6499,45
+P033,Hard Ball (Pack of 2),Sports,BoundaryX,700,1199,150
+P034,Football,Sports,GoalKick,1500,2499,80
+P035,Yoga Mat,Sports,FlexFit,1200,1999,90
+P036,Dumbbell Set 10kg,Sports,FlexFit,4100,5999,35
+P037,Badminton Racket Pair,Sports,GoalKick,1900,2999,60
+P038,Python Programming Book,Books,ReadMore,1400,2199,70
+P039,Urdu Novel,Books,ReadMore,650,999,90
+P040,Kids Story Book Set,Books,LittleReads,900,1499,80
+P041,Notebook Pack (5),Books,LittleReads,380,599,300
+P042,Data Science Handbook,Books,ReadMore,1900,2899,40
